@@ -1,17 +1,18 @@
 int[] mas = { 5, 3, 2, 6, 8 }; 
-for (int i = 0; i < mas.Length; i++) 
+for (int i = 0; i < mas.Length; i++) // цикл для прохода по массиву
 {
-    for (int j = 0; j < mas.Length - 1; j++) 
+    for (int j = 0; j < mas.Length - 1; j++) // этот цикл нужен для сравнение элементов массива
     {
-        if (mas[j] > mas[j + 1]) 
+        if (mas[j] > mas[j + 1]) // если текущее число больше следующего
         {
+            // смена мест
             int x = mas[j]; 
             mas[j] = mas[j + 1];
             mas[j + 1] = x;
         }
     }
 }
-foreach (var i in mas)
+foreach (var i in mas) //перебор уже отсортированного массива
 {
-    Console.WriteLine(i);
+    Console.WriteLine(i); // Отсортированный массив: { 2, 3, 5, 6, 8 }
 }
